@@ -1,0 +1,9 @@
+title: SuperLogic Development Suite
+description: Enterprise-grade automation suite for Linear-GitHub integration, PR reviews, code quality, and agent bootstrapping. Used by the SuperLogic engineering team for seamless development workflows.
+github: https://github.com/Superlogic/superlogic-plugin
+tags:
+  - automation
+  - workflow
+  - integration
+  - development
+  - tools
